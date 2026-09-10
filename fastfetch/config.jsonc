@@ -1,0 +1,82 @@
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+
+  "logo": {
+    "type": "file",
+    "source": "~/.config/fastfetch/logo.txt",
+    "color": {
+      "1": "#ff6fae",
+      "2": "#ffc2e0"
+    },
+    "padding": {
+      "top": 2,
+      "left": 4,
+      "right": 6
+    }
+  },
+
+  "display": {
+    "separator": "   "
+  },
+
+  "modules": [
+
+    {
+      "type": "os",
+      "key": " OS",
+      "keyColor": "light_blue"
+    },
+    {
+      "type": "kernel",
+      "key": " ├╴ Kernel",
+      "keyColor": "light_blue"
+    },
+    {
+      "type": "de",
+      "key": " ├╴ DE",
+      "keyColor": "light_blue"
+    },
+    {
+      "type": "shell",
+      "key": " ├╴ Shell",
+      "keyColor": "light_blue"
+    },
+    {
+      "type": "terminal",
+      "key": " ├╴ Terminal",
+      "keyColor": "light_blue"
+    },
+    {
+      "type": "packages",
+      "key": " └╴󰏖 Packages",
+      "keyColor": "light_blue"
+    },
+
+    {
+      "type": "host",
+      "key": "󰌢 PC",
+      "keyColor": "light_red"
+    },
+    {
+      "type": "cpu",
+      "key": " ├╴ CPU",
+      "keyColor": "light_red",
+      "format": "{1}"
+    },
+    {
+      "type": "memory",
+      "key": " ├╴󰍛 Memory",
+      "keyColor": "light_red"
+    },
+    {
+      "type": "disk",
+      "key": " ├╴󰋊 Disk",
+      "keyColor": "light_red"
+    },
+    {
+      "type": "uptime",
+      "key": " └╴󰔟 Uptime",
+      "keyColor": "light_red"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+
+desktop-color: "#000000"
+
+title-text:" "
+message-color: "#757575"
+terminal-left: "0"
+terminal-top: "0"
+terminal-width: "100%"
+terminal-height: "100%"
+terminal-border: "0"
+
++ boot_menu {
+  left = 25%
+  width = 50%
+  top = 30%
+  height = 40%
+  icon_width = 48
+  icon_height =48
+  item_height = 96
+  item_padding = 12
+  item_icon_space = 16
+  item_spacing = 12
+  menu_pixmap_style = "boot_menu_*.png"
+  item_font = "Poppins Regular 32"
+  item_color = "#EDEDED"
+  selected_item_color= "#EDEDED"
+  selected_item_pixmap_style= "select_bkg_*.png"
+  scrollbar = true
+  scrollbar_width = 12
+  scrollbar_thumb = "slider_*.png"
+}
+
++ image {
+		top = 80%+47
+		left = 50%-240
+		width = 480
+		height = 42
+		file = "menu.png"
+}
+
+
