@@ -1,0 +1,33 @@
+# Shell
+command = /usr/bin/zsh
+shell-integration = zsh
+
+# 字体
+font-family = JetBrains Mono
+font-family = Noto Sans Mono CJK SC
+font-size = 12
+
+# 主题
+theme = Catppuccin Mocha
+window-theme = dark
+
+# 窗口
+window-decoration = client
+window-padding-x = 10
+window-padding-y = 10
+background-opacity = 0.8
+
+# 光标
+cursor-style = block
+cursor-style-blink = false
+
+# 鼠标
+mouse-hide-while-typing = true
+copy-on-select = false
+
+# 滚动缓存
+scrollback-limit = 10000000
+
+# 关闭窗口确认
+confirm-close-surface = false
+
